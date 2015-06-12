@@ -1,3 +1,5 @@
+名称简写说明： JobTracker 简称 jt, TaskTracker检查 tt, JobClient检查 jc
+
 ####JobTracker启动
 项目需要引入 lts-job-tracker.jar, 或者 使用maven构建，将lts所有的jar包上传到本地的maven仓库中。后面我会将这个上传到maven中央仓库中。
 ```java
